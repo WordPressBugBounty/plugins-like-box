@@ -2,8 +2,8 @@
 Contributors: smplug-in
 Tags: facebook like box, Facebook like box widget, like box, Facebook Page, Facebook
 Requires at least: 2.9
-Tested up to: 6.9
-Stable tag: 0.8.45
+Tested up to: 7.2
+Stable tag: 0.8.46
 
 WordPress Facebook Like box plugin will help you to display like box on your website, just add our plugin widget to your sidebar and use it. Also you can use our plugin on your pages/posts and create fan page popup for your website. 
 
@@ -71,6 +71,19 @@ Try all animation effects and choose one of them or just use animation randomaly
 You can display Facebook page plugin almost everywhere on your website. You can use the shortcode for displaying even in PHP code. 
 
 **If you found any bug or have a question contact us at our plugin [SUPPORT FORUM](https://wordpress.org/support/plugin/like-box).**
+
+### Our Plugins
+
+[WooCommerce Request a Quote Plugin](https://wordpress.org/plugins/wpdevart-request-a-quote-quote-to-order-for-woocommerce/)
+[WooCommerce Estimated Delivery Date Plugin](https://wordpress.org/plugins/wpdevart-estimated-delivery-date-for-woocommerce/)
+[WooCommerce Pre-Orders Plugin](https://wordpress.org/plugins/wpdevart-pre-orders-for-woocommerce/)
+[WooCommerce Wishlist Plugin](https://wordpress.org/plugins/wda-wishlist-and-quick-view-for-woocommerce/)
+[Duplicate & Repeat Orders for WooCommerce](https://wordpress.org/plugins/wpdevart-duplicate-repeat-orders-for-woocommerce/)
+[AI Schema & GEO for WooCommerce](https://wordpress.org/plugins/wda-ai-schema-geo-for-woocommerce/)
+[WordPress Booking Calendar Plugin](https://wordpress.org/plugins/booking-calendar/)
+[WordPress Countdown Plugin](https://wordpress.org/plugins/widget-countdown/)
+[WordPress Coming Soon Plugin](https://wordpress.org/plugins/coming-soon-page/)
+[WordPress Organization Chart Plugin](https://wordpress.org/plugins/organization-chart/)
 
 == Installation ==
 
@@ -739,6 +752,10 @@ Contact us at support@wpdevart.com and we will send you the pro version.
 = 0.8.45 =
 
 * Minor changes.
+
+= 0.8.46 =
+
+* Updated the featured plugins list.
 
 ==Step by step guide==
 

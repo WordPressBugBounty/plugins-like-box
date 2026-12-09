@@ -930,11 +930,11 @@ die;
 							'title'			=>	'WordPress Gallery plugin',
 							'description'	=>	'The gallery plugin is a useful tool that will help you to create Galleries and Albums. Try our nice Gallery views and awesome animations.'
 							),	
-				'countdown-extended'=>array(
-							'image_url'		=>	$this->plugin_url.'images/featured_plugins/icon-128x128.png',
-							'site_url'		=>	'https://wpdevart.com/wordpress-countdown-extended-version/',
-							'title'			=>	'WordPress Countdown Extended',
-							'description'	=>	'Countdown Extended is a fresh and extended version of the countdown timer. You can easily create and add countdown timers to your website.'
+				'deposits-payment-plans'=>array(
+							'image_url'		=>	$this->plugin_url.'images/featured_plugins/deposits-payment-plans.png',
+							'site_url'		=>	'https://wpdevart.com/woocommerce-deposits-payment-plans-plugin/',
+							'title'			=>	'WooCommerce Deposits & Payment Plans',
+							'description'	=>	'Offer deposits, installments, and flexible partial payments. It also takes care of schedules, payment links, and more.'
 							),									
 				'coming_soon'=>array(
 							'image_url'		=>	$this->plugin_url.'images/featured_plugins/coming_soon.png',
@@ -960,11 +960,11 @@ die;
 							'title'			=>	'WordPress Booking Calendar',
 							'description'	=>	'WordPress Booking Calendar plugin is an awesome tool to create a booking system for your website. Create booking calendars in a few minutes.'
 							),
-				'Pricing Table'=>array(
-							'image_url'		=>	$this->plugin_url.'images/featured_plugins/Pricing-table.png',
-							'site_url'		=>	'https://wpdevart.com/wordpress-pricing-table-plugin/',
-							'title'			=>	'WordPress Pricing Table',
-							'description'	=>	'WordPress Pricing Table plugin is a nice tool for creating beautiful pricing tables. Use WpDevArt pricing table themes and create tables just in a few minutes.'
+				'estimated-delivery-date'=>array(
+							'image_url'		=>	$this->plugin_url.'images/featured_plugins/estimated-delivery-date.png',
+							'site_url'		=>	'https://wpdevart.com/woocommerce-estimated-delivery-date-plugin/',
+							'title'			=>	'WooCommerce Estimated Delivery Date',
+							'description'	=>	'This is a powerful tool for adding and managing estimated delivery dates for your products.'
 							),						
 				'youtube'=>array(
 							'image_url'		=>	$this->plugin_url.'images/featured_plugins/youtube.png',
@@ -996,11 +996,23 @@ die;
 							'title'			=>	'WordPress Vertical Menu',
 							'description'	=>	'WordPress Vertical Menu is a handy tool for adding nice vertical menus. You can add icons for your website vertical menus using our plugin.'
 							),
-				'duplicate_page'=>array(
-							'image_url'		=>	$this->plugin_url.'images/featured_plugins/featured-duplicate.png',
-							'site_url'		=>	'https://wpdevart.com/wordpress-duplicate-page-plugin-easily-clone-posts-and-pages/',
-							'title'			=>	'WordPress Duplicate page',
-							'description'	=>	'Duplicate Page or Post is a great tool that allows duplicating pages and posts. Now you can do it with one click.'
+				'wishlist-quick-view'=>array(
+							'image_url'		=>	$this->plugin_url.'images/featured_plugins/wishlist-quick-view.png',
+							'site_url'		=>	'https://wpdevart.com/woocommerce-wishlist-quick-view-plugin/',
+							'title'			=>	'WooCommerce Wishlist & Quick View',
+							'description'	=>	'This plugin is a great tool for any store. Its functionality allows site visitors to preview products in a quick view pop-up window and add them to their wishlist.'
+							),
+				'request-quote'=>array(
+							'image_url'		=>	$this->plugin_url.'images/featured_plugins/request-quote.png',
+							'site_url'		=>	'https://wpdevart.com/woocommerce-request-a-quote-plugin/',
+							'title'			=>	'WooCommerce Request a Quote',
+							'description'	=>	'This plugin is very useful if you need to collect quote requests, offer custom deals, and much more.'
+							),
+				'pre-order'=>array(
+							'image_url'		=>	$this->plugin_url.'images/featured_plugins/pre-order.png',
+							'site_url'		=>	'https://wpdevart.com/woocommerce-pre-order-plugin-with-deposits/',
+							'title'			=>	'WooCommerce Pre-order',
+							'description'	=>	'This plugin allows you to turn any product into a pre-order item with a release date and countdown.'
 							),
 			);
 			$html = '';
