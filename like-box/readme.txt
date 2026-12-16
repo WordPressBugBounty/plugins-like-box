@@ -3,7 +3,7 @@ Contributors: smplug-in
 Tags: facebook like box, Facebook like box widget, like box, Facebook Page, Facebook
 Requires at least: 2.9
 Tested up to: 7.2
-Stable tag: 0.8.46
+Stable tag: 0.8.47
 
 WordPress Facebook Like box plugin will help you to display like box on your website, just add our plugin widget to your sidebar and use it. Also you can use our plugin on your pages/posts and create fan page popup for your website. 
 
@@ -756,6 +756,11 @@ Contact us at support@wpdevart.com and we will send you the pro version.
 = 0.8.46 =
 
 * Updated the featured plugins list.
+
+= 0.8.47 =
+
+* Fixed the "?" help icon styling in the admin panel.
+* Changed the "pro" labels to "Pro" in the admin panel.
 
 ==Step by step guide==
 

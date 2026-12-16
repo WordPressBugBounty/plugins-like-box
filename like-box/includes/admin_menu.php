@@ -79,16 +79,21 @@ class like_box_admin_menu{
 		}
 		.desription_class{
 			float: right;
-			cursor: default;
-			color: #0074a2;
-			font-size: 18px;
-			font-weight: bold;
-			border: 1px solid #000000;
-			border-radius: 200px;
-			height: 20px;
-			padding-left: 6px;
-			padding-right: 6px;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			box-sizing: border-box;
+			width: 22px;
+			height: 22px;
+			padding: 0;
 			margin-left: 15px;
+			cursor: default;
+			color: #7052fb;
+			font-size: 14px;
+			font-weight: bold;
+			line-height: 1;
+			border: 1px solid #7052fb;
+			border-radius: 50%;
 		}
 		.pro_feature {
 		  font-size: 13px;
@@ -114,7 +119,7 @@ class like_box_admin_menu{
                     </tr>
                     <tr>
                         <td>
-                         	Like box Animation <span class="pro_feature"> (pro)</span><span  class="desription_class" title="Select the animation type of the Facebook like box.">?</span>
+                         	Like box Animation <span class="pro_feature"> (Pro)</span><span  class="desription_class" title="Select the animation type of the Facebook like box.">?</span>
                         </td>
                         <td>
                           <?php  like_box_setting::generete_animation_select('animation_efect','none') ?>
@@ -122,7 +127,7 @@ class like_box_admin_menu{
                     </tr>
                     <tr>
                         <td>
-                         	Like box border <span class="pro_feature"> (pro)</span><span title="Show Facebook like box border." class="desription_class">?</span>
+                         	Like box border <span class="pro_feature"> (Pro)</span><span title="Show Facebook like box border." class="desription_class">?</span>
                         </td>
                         <td>
                             <select onMouseDown="alert(pro_text); return false;" id="like_box_show_border">
@@ -133,7 +138,7 @@ class like_box_admin_menu{
                     </tr>
                      <tr>
                         <td>
-                         	Like box border color <span class="pro_feature"> (pro)</span><span title="Select the Border Color of Facebook Like box." class="desription_class">?</span>
+                         	Like box border color <span class="pro_feature"> (Pro)</span><span title="Select the Border Color of Facebook Like box." class="desription_class">?</span>
                         </td>
                         <td>
                           <div onClick="alert(pro_text); return false;" class="disabled_picker">
@@ -456,7 +461,7 @@ die;
 					</tr>
                 	<tr>
 						<td>
-							Show/Hide the like box Popup on these pages  <span class="pro_feature"> (pro)</span><span title="Choose the action to show or hide the like box Popup from the below list." class="desription_class">?</span>
+							Show/Hide the like box Popup on these pages  <span class="pro_feature"> (Pro)</span><span title="Choose the action to show or hide the like box Popup from the below list." class="desription_class">?</span>
 						</td>
 						<td>
                            <select class="pro_select">
@@ -467,7 +472,7 @@ die;
 					</tr> 
 					<tr>
 						<td>
-							Select the list <span class="pro_feature"> (pro)</span> <span title="Click on the field and then choose something from the list." class="desription_class">?</span>
+							Select the list <span class="pro_feature"> (Pro)</span> <span title="Click on the field and then choose something from the list." class="desription_class">?</span>
 						</td>
 						<td>
                          	<input class="pro_input" type="text" value="">
@@ -475,7 +480,7 @@ die;
 					</tr>                             
 					<tr>
 						<td>
-							Popup display periodicity  <span class="pro_feature"> (pro)</span> <span title="Select the display periodicity of the Popup." class="desription_class">?</span>
+							Popup display periodicity  <span class="pro_feature"> (Pro)</span> <span title="Select the display periodicity of the Popup." class="desription_class">?</span>
 						</td>
 						<td>
                            <select class="pro_select" id="like_box_popup_show_quantity">
@@ -486,7 +491,7 @@ die;
 					</tr>
                     <tr>
 						<td>
-							Time to display the Popup <span class="pro_feature"> (pro)</span> <span title="Type the time when the Like box popup should appear after the page loads." class="desription_class">?</span>
+							Time to display the Popup <span class="pro_feature"> (Pro)</span> <span title="Type the time when the Like box popup should appear after the page loads." class="desription_class">?</span>
 						</td>
 						<td>
 							<input class="pro_input" type="text" name="like_box_secont_befor_show"  id="like_box_secont_befor_show" value="1">(Seconds)
@@ -538,7 +543,7 @@ die;
                     <tr>
                   
 						<td>
-							Show the border <span class="pro_feature"> (pro)</span>  <span title="Select to show/hide the Facebook like box border." class="desription_class">?</span>
+							Show the border <span class="pro_feature"> (Pro)</span>  <span title="Select to show/hide the Facebook like box border." class="desription_class">?</span>
 						</td>
 						<td>
                            <select class="pro_select" id="like_box_show_border">
@@ -549,7 +554,7 @@ die;
 					</tr>
                      <tr >
                         <td>
-                           Border color <span class="pro_feature"> (pro)</span> <span title="Set the border color of the Facebook Like box." class="desription_class">?</span>
+                           Border color <span class="pro_feature"> (Pro)</span> <span title="Set the border color of the Facebook Like box." class="desription_class">?</span>
                         </td>
                         <td>
 							<div class="wp-picker-container disabled_picker">
@@ -659,7 +664,7 @@ die;
 					</tr>
                 	<tr>
 						<td>
-							Show/Hide the Sticky box on these pages <span class="pro_feature"> (pro)</span><span title="Choose the action to show or hide like box sticky box from the below list." class="desription_class">?</span>
+							Show/Hide the Sticky box on these pages <span class="pro_feature"> (Pro)</span><span title="Choose the action to show or hide like box sticky box from the below list." class="desription_class">?</span>
 						</td>
 						<td>
                            <select class="pro_select">
@@ -670,7 +675,7 @@ die;
 					</tr> 
 					<tr>
 						<td>
-							Select the list <span class="pro_feature"> (pro)</span> <span title="Click on the field and then choose something from the list." class="desription_class">?</span>
+							Select the list <span class="pro_feature"> (Pro)</span> <span title="Click on the field and then choose something from the list." class="desription_class">?</span>
 						</td>
 						<td>
                          	<input class="pro_input" type="text" value="">
@@ -678,7 +683,7 @@ die;
 					</tr>
                     <tr>
 						<td>
-							Sticky box position <span class="pro_feature"> (pro)</span> <span title="Select the position of the Sticky box." class="desription_class">?</span>
+							Sticky box position <span class="pro_feature"> (Pro)</span> <span title="Select the position of the Sticky box." class="desription_class">?</span>
 						</td>
 						<td>
 							<select class="pro_select" id="like_box_sidebar_slide_position">
@@ -697,7 +702,7 @@ die;
 					</tr>
                     <tr>
                         <td>
-                           Sticky box button bg color  <span class="pro_feature"> (pro)</span> <span title="Set the background color of the Sticky box button." class="desription_class">?</span>
+                           Sticky box button bg color  <span class="pro_feature"> (Pro)</span> <span title="Set the background color of the Sticky box button." class="desription_class">?</span>
                         </td>
                         <td>
 							<div class="wp-picker-container disabled_picker">
@@ -707,7 +712,7 @@ die;
                     </tr>
                     <tr>
                         <td>
-                          Sticky box border color <span class="pro_feature"> (pro)</span> <span title="Set the border color of the Sticky box" class="desription_class">?</span>
+                          Sticky box border color <span class="pro_feature"> (Pro)</span> <span title="Set the border color of the Sticky box" class="desription_class">?</span>
                         </td>
                         <td>
                         	<div class="wp-picker-container disabled_picker">

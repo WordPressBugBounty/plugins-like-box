@@ -299,7 +299,7 @@
 			
 			function wpda_likebox_title_and_description(element_title,element_description,pro_feature=false){
 				if(pro_feature){
-					var pro_element=el("span",{className:"pro_feature"}," (pro)");
+					var pro_element=el("span",{className:"pro_feature"}," (Pro)");
 				}else{
 					var pro_element="";
 				}

@@ -3,11 +3,14 @@
 Plugin Name: WpDevArt Social Like Box
 Plugin URI: https://wordpress.org/plugins/like-box
 Description: WpDevArt Social (Facebook) like box plugin will help you to display Facebook like box on your wesite, just add Facebook Like box widget to your sidebar and use it. Also you can use Facebook Like box on your pages/posts and create Facebook Like box popup for your website.
-Version: 0.8.46
+Version: 0.8.47
 Author: smplug-in
 Author URI: https://wpdevart.com/wordpress-facebook-like-box-plugin/
 License: GPL/GPL3
 */
+
+if (!defined('WPDEVART_LIKEBOX_VERSION'))
+	define('WPDEVART_LIKEBOX_VERSION', '0.8.47');
 
 
 class like_box_main {
@@ -81,10 +84,10 @@ class like_box_main {
 		wp_register_script('like-box-front-end', $this->like_box_plugin_url . 'includes/javascript/front_end_js.js');
 		wp_register_style('front_end_like_box', $this->like_box_plugin_url . 'includes/style/style.css');
 		wp_register_style('animated', $this->like_box_plugin_url . 'includes/style/effects.css');
-		wp_register_style('like-box-admin-style', $this->like_box_plugin_url . 'includes/style/admin-style.css');
+		wp_register_style('like-box-admin-style', $this->like_box_plugin_url . 'includes/style/admin-style.css', array(), WPDEVART_LIKEBOX_VERSION);
 
-		wp_register_script('wpda_like_box_gutenberg_js', $this->like_box_plugin_url . 'includes/gutenberg/block.js', array('wp-element', 'wp-blocks', 'wp-i18n',  'wp-editor', 'underscore'));
-		wp_register_style('wpda_like_box_gutenberg_css', $this->like_box_plugin_url . 'includes/gutenberg/style.css');
+		wp_register_script('wpda_like_box_gutenberg_js', $this->like_box_plugin_url . 'includes/gutenberg/block.js', array('wp-element', 'wp-blocks', 'wp-i18n',  'wp-editor', 'underscore'), WPDEVART_LIKEBOX_VERSION);
+		wp_register_style('wpda_like_box_gutenberg_css', $this->like_box_plugin_url . 'includes/gutenberg/style.css', array(), WPDEVART_LIKEBOX_VERSION);
 	}
 
 	/*############ Call Base Filters Function ##################*/

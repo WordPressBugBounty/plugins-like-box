@@ -107,16 +107,21 @@
 
 .wpda_likebox_element_description {
     float: right;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    margin-left: 15px;
     cursor: default;
     color: #7052fb;
-    font-size: 18px;
+    font-size: 14px;
     font-weight: bold;
+    line-height: 1;
     border: 1px solid #7052fb;
-    border-radius: 200px;
-    height: 23px;
-    padding-left: 6px;
-    padding-right: 6px;
-    margin-left: 15px;
+    border-radius: 50%;
 }
 
 .wpda_simple_input_time {
